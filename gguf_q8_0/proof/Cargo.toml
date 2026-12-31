@@ -1,0 +1,12 @@
+[package]
+name = "candidate"
+version = "0.1.0"
+edition = "2024"
+publish = false
+
+[workspace]
+
+[dependencies]
+cuda-device = { git = "https://github.com/NVIDIA/cuda-rust.git", rev = "8a1eb30c5709788223b739b84f68194a0924ca37" }
+cuda-host = { git = "https://github.com/NVIDIA/cuda-rust.git", rev = "8a1eb30c5709788223b739b84f68194a0924ca37" }
+cuda-core = { git = "https://github.com/NVIDIA/cuda-rust.git", rev = "8a1eb30c5709788223b739b84f68194a0924ca37" }

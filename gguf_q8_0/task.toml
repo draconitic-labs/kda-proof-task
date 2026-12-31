@@ -1,0 +1,11 @@
+schema_version = 1
+name = "gguf_q8_0"
+languages = ["cuda"]
+
+[eval]
+runner = "script"
+entry = "eval.py"
+
+[size_policy]
+axis = "rows"
+large_min = 4096
